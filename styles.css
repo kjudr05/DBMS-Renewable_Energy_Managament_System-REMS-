@@ -1,0 +1,130 @@
+/* ===============================
+   GLOBAL APP BACKGROUND (NEW)
+================================ */
+.stApp {
+    background: radial-gradient(
+        circle at center,
+        #f8faff 0%,
+        #f2f5fb 45%,
+        #e9eef6 75%,
+        #e3e9f2 100%
+    );
+    color: #1a4a7c;
+}
+
+/* ===============================
+   HEADINGS
+================================ */
+h1, h2, h3 {
+    color: #1a4a7c !important;
+    font-weight: 700;
+}
+
+/* ===============================
+   DIVIDER BAR
+================================ */
+hr {
+    border: none;
+    height: 1.5px;
+    background-color: #9fb7d9;
+    margin: 20px 0;
+}
+
+/* ===============================
+   BUTTONS
+================================ */
+div.stButton > button {
+    background-color: #3aaef2 !important;
+    color: #0f355e !important;
+    border-radius: 45px !important;
+    height: 70px !important;
+    font-size: 16px !important;
+    font-weight: 700 !important;
+    border: none !important;
+    box-shadow: 2px 4px 10px rgba(0,0,0,0.15);
+}
+
+div.stButton > button:hover {
+    background-color: #2f9de3 !important;
+    color: #ffffff !important;
+}
+
+/* ===============================
+   INPUTS & LABELS
+================================ */
+label {
+    color: #1a4a7c !important;
+    font-weight: 600;
+}
+
+input, textarea {
+    color: #1a4a7c !important;
+}
+
+/* ===============================
+   TABLES
+================================ */
+thead th {
+    background-color: #d9e7f5 !important;
+    color: #1a4a7c !important;
+    font-weight: 700;
+}
+
+tbody td {
+    color: #3b5f87 !important;
+}
+
+/* ===============================
+   FOOTER
+================================ */
+.footer-text {
+    text-align: center;
+    color: #3b5f87;
+    font-weight: 600;
+}
+
+.dept {
+    background: #f0a04b;
+    padding: 6px 18px;
+    border-radius: 4px;
+    color: #ffffff;
+}
+/* ===============================
+   INPUT FIELDS – WHITE BACKGROUND
+   BLACK TEXT + VISIBLE CURSOR
+   (ALL PAGES)
+================================ */
+
+/* Text input, password, email */
+input[type="text"],
+input[type="password"],
+input[type="email"],
+textarea {
+    background-color: #ffffff !important;   /* white input bar */
+    color: #000000 !important;              /* black text */
+    caret-color: #000000 !important;        /* visible cursor */
+    border: 1.5px solid #9fb7d9 !important; /* soft border */
+    border-radius: 12px !important;
+    padding: 12px !important;
+    font-size: 15px !important;
+}
+
+/* On focus (when clicking the bar) */
+input:focus,
+textarea:focus {
+    outline: none !important;
+    border: 2px solid #3aaef2 !important;   /* blue focus ring */
+    box-shadow: 0 0 6px rgba(58,174,242,0.4);
+}
+
+/* Placeholder text */
+::placeholder {
+    color: #6b7280 !important;
+    opacity: 1;
+}
+
+/* OTP eye icon visibility */
+button[aria-label="Show password"],
+button[aria-label="Hide password"] {
+    color: #000000 !important;
+}

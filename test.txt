@@ -1,0 +1,11 @@
+# -----------------------------
+# LOGOUT BUTTON
+# -----------------------------
+if st.button("LOGOUT"):
+    cookies["authenticated"] = "false"
+    cookies.save()
+
+    st.session_state.authenticated = False
+    st.session_state.page = "login"
+
+    st.rerun()
